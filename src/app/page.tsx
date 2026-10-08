@@ -7,8 +7,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 
-/** Replace with the official trailer URL when available. */
-const TRAILER_URL = "";
+const TRAILER_URL = "https://vimeo.com/1209107633/303f4251b9";
 
 // Icons as SVG components
 const PlayIcon = () => (
@@ -474,33 +473,40 @@ function GallerySection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
-          {galleryItems.map((item, index) => (
-            <div
-              key={item.id}
-              className={`group relative overflow-hidden rounded-xl bg-gradient-to-br from-secondary to-muted
-                ${item.aspect === "portrait" ? "row-span-2" : ""}
-                ${item.aspect === "landscape" && index === 0 ? "md:col-span-2" : ""}
-              `}
-            >
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 auto-rows-fr">
+          {galleryItems.map((item, index) => {
+            const isFeatured = index === 0;
+            // Side tiles next to the wide bridge must stretch — same aspect-video
+            // width math leaves a gap under JUSTICE otherwise.
+            const mediaClass =
+              item.aspect === "portrait"
+                ? "aspect-[3/4] h-full"
+                : isFeatured
+                  ? "aspect-video"
+                  : "aspect-video md:absolute md:inset-0 md:aspect-auto";
+
+            return (
               <div
-                className={`relative w-full
-                ${item.aspect === "portrait" ? "aspect-[3/4]" : ""}
-                ${item.aspect === "landscape" ? "aspect-video" : ""}
+                key={item.id}
+                className={`group relative overflow-hidden rounded-xl bg-gradient-to-br from-secondary to-muted h-full
+                ${item.aspect === "portrait" ? "row-span-2" : ""}
+                ${isFeatured ? "md:col-span-2" : ""}
               `}
               >
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-105"
-                  style={{ objectPosition: item.objectPosition }}
-                  sizes="(max-width: 768px) 50vw, 40vw"
-                />
-                <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors pointer-events-none" />
+                <div className={`relative w-full ${mediaClass}`}>
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    style={{ objectPosition: item.objectPosition }}
+                    sizes="(max-width: 768px) 50vw, 40vw"
+                  />
+                  <div className="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors pointer-events-none" />
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
