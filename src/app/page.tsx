@@ -524,22 +524,22 @@ function PressSection() {
     {
       quote:
         "The escape into Jane Howard's joyful, unconventional world in New Orleans was so full of laughs and heart. What surprised me most was that it's 99% true! I'll leave it to future audiences to figure out the hilarious tongue-in-cheek 1% fiction.",
-      source: "Rose Morand, Detroit Premiere",
+      source: "Rose Morand",
     },
     {
       quote:
         "Blessed is a completely delightful journey into the world of J-Bird, a beloved neighborhood fixture who, along with her best friend Linda, reveals the authentic warmth and spirit of the New Orleans community and its flamboyant characters. Unfolding in a tapestry of vignettes, capers and stories, it is a truly original work that is at moments lyrical, endearing, and laugh-out-loud funny.",
-      source: "Doug Green, New Orleans Premiere",
+      source: "Doug Green",
     },
     {
       quote:
         "I came to the movie having had no idea what it was about. I vaguely thought it was about a bike race. There is no way to prepare yourself for the surprise and delight of Blessed. All I can say is \"Come along for the ride.\"",
-      source: "Matt Danaher, New Orleans Premiere",
+      source: "Matt Danaher",
     },
     {
       quote:
         "A love letter to New Orleans that left me laughing, smiling, and wanting to ride a bad-ass lighted bike through the streets of a city.",
-      source: "Friend of Grace, Detroit Premiere",
+      source: "Friend of Grace",
     },
   ];
 
