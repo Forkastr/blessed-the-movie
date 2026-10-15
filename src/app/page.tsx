@@ -1,13 +1,15 @@
 "use client";
 
-import { useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 
-const TRAILER_URL = "https://vimeo.com/1209107633/303f4251b9";
+const TRAILER_EMBED_SRC =
+  "https://player.vimeo.com/video/1209107633?h=303f4251b9&badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1";
 
 // Icons as SVG components
 const PlayIcon = () => (
@@ -124,9 +126,61 @@ function Navigation() {
   );
 }
 
+function TrailerModal({ onClose }: { onClose: () => void }) {
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onClose();
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [onClose]);
+
+  return createPortal(
+    <div
+      className="fixed inset-0 z-[80] overflow-y-auto bg-black/85"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Blessed Trailer"
+      onClick={onClose}
+    >
+      <div className="flex min-h-full items-center justify-center p-4 sm:p-8">
+        <div className="w-full max-w-5xl" onClick={(event) => event.stopPropagation()}>
+          <div className="mb-3 flex justify-end">
+            <button
+              type="button"
+              onClick={onClose}
+              className="rounded-full bg-white/15 px-3 py-1.5 text-sm font-medium text-white hover:bg-white/25"
+              aria-label="Close trailer"
+            >
+              Close
+            </button>
+          </div>
+          <div className="relative w-full overflow-hidden rounded-lg bg-black" style={{ paddingTop: "56.25%" }}>
+            <iframe
+              src={TRAILER_EMBED_SRC}
+              className="absolute inset-0 h-full w-full"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
+              title="Blessed Trailer"
+            />
+          </div>
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}
+
 // Hero Section — Overview
 function HeroSection() {
-  const trailerHref = TRAILER_URL || "#trailer";
+  const [trailerOpen, setTrailerOpen] = useState(false);
+  const closeTrailer = useCallback(() => setTrailerOpen(false), []);
 
   return (
     <section className="relative min-h-screen flex items-end sm:items-center overflow-hidden">
@@ -165,26 +219,17 @@ function HeroSection() {
 
         <div className="flex flex-col sm:flex-row gap-4 items-start">
           <Button
-            asChild
+            type="button"
             size="lg"
             className="group gap-2 text-lg px-8 py-6 rounded-full bg-primary hover:bg-primary/90 shadow-lg shadow-black/30"
+            onClick={() => setTrailerOpen(true)}
           >
-            <a
-              href={trailerHref}
-              {...(TRAILER_URL
-                ? { target: "_blank", rel: "noopener noreferrer" }
-                : {})}
-              id={!TRAILER_URL ? "trailer" : undefined}
-            >
-              <PlayIcon />
-              Watch Trailer
-            </a>
+            <PlayIcon />
+            Watch Trailer
           </Button>
-          {!TRAILER_URL && (
-            <p className="text-sm text-white/55 self-center">Trailer link coming soon</p>
-          )}
         </div>
       </div>
+      {trailerOpen && <TrailerModal onClose={closeTrailer} />}
     </section>
   );
 }

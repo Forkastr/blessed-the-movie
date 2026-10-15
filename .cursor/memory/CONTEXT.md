@@ -33,7 +33,7 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 - Read `.cursor/memory/VERIFY.md` before declaring done
 - Hero image: `public/images/hero-bridge.png` (placeholder until lighted-bikes still arrives)
-- Trailer URL: Vimeo `https://vimeo.com/1209107633/303f4251b9` (set in `TRAILER_URL`)
+- Trailer: Watch Trailer opens an on-page Vimeo player (`player.vimeo.com/video/1209107633`, hash `303f4251b9`)
 - Press assets (release PDF, one-pager) arrive separately — keep "coming soon" until files land
 
 ## Known gotchas

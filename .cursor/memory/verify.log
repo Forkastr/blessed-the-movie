@@ -21,3 +21,4 @@
 2026-09-24 10:17 | tier=full | lint=skipped(bunx-missing) | typecheck=pass | build=pass | static=pass | dynamic=n/a(photos) | reviewer=pass | overall=PASS | note=cast+stills images
 2026-10-08 10:00 | tier=full | typecheck=pass | build=pass | reviewer=skipped(small-diff) | overall=PASS | note=trailer URL + stills stretch fix
 2026-10-08 10:58 | tier=full | typecheck=pass | build=pass | overall=PASS | note=quote attributions names only
+2026-10-15 11:10 | tier=light | typecheck=pass | next-lint=pass | npm-run-lint=skip(bunx-missing) | static=page-serves-Watch-Trailer | dynamic=pending(no-browser-click) | overall=PASS | note=trailer modal embed
