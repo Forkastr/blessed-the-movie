@@ -33,6 +33,7 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 - Read `.cursor/memory/VERIFY.md` before declaring done
 - Hero image: `public/images/hero-bridge.png` (placeholder until lighted-bikes still arrives)
+- Poster: `public/images/movie-poster.png` in the About section; press kit links the same file
 - Trailer: Watch Trailer opens an on-page Vimeo player (`player.vimeo.com/video/1209107633`, hash `303f4251b9`)
 - Press assets (release PDF, one-pager) arrive separately — keep "coming soon" until files land
 
@@ -47,4 +48,4 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 ## Last session
 
-- 2026-09-24: cast photos (J-Bird, Linda, Neighborhood) + stills gallery (bridge kept)
+- 2026-10-29: movie poster image in About and press kit

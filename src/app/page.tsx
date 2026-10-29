@@ -41,19 +41,6 @@ const MailIcon = () => (
   </svg>
 );
 
-const FilmIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="w-5 h-5">
-    <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18" />
-    <line x1="7" y1="2" x2="7" y2="22" />
-    <line x1="17" y1="2" x2="17" y2="22" />
-    <line x1="2" y1="12" x2="22" y2="12" />
-    <line x1="2" y1="7" x2="7" y2="7" />
-    <line x1="2" y1="17" x2="7" y2="17" />
-    <line x1="17" y1="17" x2="22" y2="17" />
-    <line x1="17" y1="7" x2="22" y2="7" />
-  </svg>
-);
-
 const StarIcon = () => (
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4">
     <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
@@ -271,14 +258,14 @@ function SynopsisSection() {
           </div>
 
           <div className="relative">
-            <div className="aspect-[2/3] rounded-2xl bg-gradient-to-br from-primary/20 via-accent/10 to-secondary overflow-hidden shadow-2xl border border-border">
-              <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                <div className="w-20 h-20 rounded-full bg-primary/20 flex items-center justify-center mb-6">
-                  <FilmIcon />
-                </div>
-                <h3 className="font-display text-3xl font-bold mb-2">Movie Poster</h3>
-                <p className="text-muted-foreground">Coming Soon</p>
-              </div>
+            <div className="relative aspect-[2/3] rounded-2xl overflow-hidden shadow-2xl border border-border">
+              <Image
+                src="/images/movie-poster.png"
+                alt="Blessed movie poster. J-Bird and Linda stand together in painted aprons under a red awning. A New Orleans film by Jane Howard."
+                fill
+                className="object-cover object-center"
+                sizes="(max-width: 1024px) 100vw, 40vw"
+              />
             </div>
             <div className="absolute -bottom-4 -right-4 w-full h-full border-2 border-primary/30 rounded-2xl -z-10" />
           </div>
@@ -559,9 +546,9 @@ function GallerySection() {
 }
 
 function PressSection() {
-  const pressAssets = [
+  const pressAssets: { name: string; status: string; note: string; href?: string }[] = [
     { name: "Press Release", status: "Coming soon", note: "PDF" },
-    { name: "Movie Poster", status: "Coming soon", note: "High-res" },
+    { name: "Movie Poster", status: "PNG", note: "Poster", href: "/images/movie-poster.png" },
     { name: "One-pager", status: "Coming soon", note: "In progress" },
   ];
 
@@ -610,7 +597,7 @@ function PressSection() {
               {pressAssets.map((asset) => (
                 <Card
                   key={asset.name}
-                  className="p-4 flex items-center justify-between opacity-80"
+                  className={`p-4 flex items-center justify-between ${asset.href ? "" : "opacity-80"}`}
                 >
                   <div className="flex items-center gap-4">
                     <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
@@ -623,9 +610,17 @@ function PressSection() {
                       </p>
                     </div>
                   </div>
-                  <Badge variant="outline" className="text-muted-foreground border-border">
-                    Soon
-                  </Badge>
+                  {asset.href ? (
+                    <a href={asset.href} download>
+                      <Badge variant="outline" className="text-primary border-primary/40">
+                        Download
+                      </Badge>
+                    </a>
+                  ) : (
+                    <Badge variant="outline" className="text-muted-foreground border-border">
+                      Soon
+                    </Badge>
+                  )}
                 </Card>
               ))}
             </div>

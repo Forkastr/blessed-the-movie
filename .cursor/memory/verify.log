@@ -22,3 +22,4 @@
 2026-10-08 10:00 | tier=full | typecheck=pass | build=pass | reviewer=skipped(small-diff) | overall=PASS | note=trailer URL + stills stretch fix
 2026-10-08 10:58 | tier=full | typecheck=pass | build=pass | overall=PASS | note=quote attributions names only
 2026-10-15 11:10 | tier=light | typecheck=pass | next-lint=pass | npm-run-lint=skip(bunx-missing) | static=page-serves-Watch-Trailer | dynamic=pending(no-browser-click) | overall=PASS | note=trailer modal embed
+2026-10-29 13:10 | tier=light | typecheck=pass | static=poster-visible-about-and-press-download | dynamic=n/a | overall=PASS | note=movie poster image
