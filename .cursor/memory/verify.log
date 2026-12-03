@@ -23,3 +23,5 @@
 2026-10-08 10:58 | tier=full | typecheck=pass | build=pass | overall=PASS | note=quote attributions names only
 2026-10-15 11:10 | tier=light | typecheck=pass | next-lint=pass | npm-run-lint=skip(bunx-missing) | static=page-serves-Watch-Trailer | dynamic=pending(no-browser-click) | overall=PASS | note=trailer modal embed
 2026-10-29 13:10 | tier=light | typecheck=pass | static=poster-visible-about-and-press-download | dynamic=n/a | overall=PASS | note=movie poster image
+2026-10-29 13:15 | tier=full | typecheck=pass | next-lint=pass | build=pass | reviewer=pass | static=live-poster | overall=PASS | note=pushed ac1123c to origin/main
+2026-12-03 10:50 | tier=full | typecheck=pass | next-lint=pass | build=pass | reviewer=pass | static=hero-and-about-copy | dynamic=n/a | overall=PASS | note=new synopsis and hero tagline; npm run lint skipped (bunx missing), used npx tsc and npx next lint

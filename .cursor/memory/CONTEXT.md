@@ -48,4 +48,4 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 ## Last session
 
-- 2026-10-29: movie poster image in About and press kit
+- 2026-12-03: replaced About synopsis and hero tagline; pushed to origin/main

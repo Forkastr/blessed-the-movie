@@ -189,7 +189,7 @@ function HeroSection() {
           <span className="text-primary-foreground/90">
             <BikeIcon />
           </span>
-          <span className="text-sm font-medium text-white/90">A Comedy Film</span>
+          <span className="text-sm font-medium text-white/90">A Comedy Film. Sort Of.</span>
         </div>
 
         <h1 className="font-display text-6xl sm:text-7xl md:text-8xl lg:text-9xl font-bold tracking-tight mb-3 text-white">
@@ -199,9 +199,10 @@ function HeroSection() {
           The Movie
         </p>
 
-        <p className="max-w-xl text-lg sm:text-xl text-white/80 mb-10 leading-relaxed">
-          A heartfelt comedy about J-Bird, her bike rental shop, the colorful customers who roll through,
-          and the unbreakable bond with her assistant Linda.
+        <p className="max-w-2xl text-lg sm:text-xl text-white/80 mb-10 leading-relaxed">
+          When two unlikely friends in their sixties join forces at a backyard bike rental in New Orleans,
+          an astonishing assortment of people pass through their gates, creating a hilarious, unpredictable
+          portrait of friendship, human misunderstanding, and American life.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 items-start">
@@ -234,25 +235,32 @@ function SynopsisSection() {
               About the Film
             </Badge>
             <h2 className="font-display text-4xl sm:text-5xl font-bold mb-6">
-              One Summer. <br />
-              <span className="text-primary">Endless Stories.</span>
+              Only in America. <br />
+              <span className="text-primary">Especially in New Orleans.</span>
             </h2>
             <div className="space-y-4 text-lg text-foreground/70 leading-relaxed">
               <p>
-                At Jaybird&apos;s Bike Rental, bicycles are only the beginning. Every day, locals, tourists,
-                musicians, and neighbors roll through the backyard gate, bringing with them laughter,
-                unexpected adventures, and stories that could only happen in New Orleans.
+                When two unlikely friends in their sixties join forces at a backyard bike rental in New
+                Orleans, an astonishing assortment of people pass through their gates. Each brings a story of
+                their own. Most are laugh-out-loud funny; others are unexpectedly tender.
               </p>
               <p>
-                Through the enduring friendship of J-Bird and her assistant Linda, Blessed celebrates the
-                people who create community one small act of kindness at a time. As lives intersect through
-                music, neighborhood traditions, and shared experiences, strangers become friends and ordinary
-                moments become unforgettable.
+                Inspired by actual events at writer and director Jane Howard’s own neighborhood bike
+                rental, BLESSED departs from traditional storytelling, weaving together a series of endearing
+                vignettes that gradually build toward an unexpected and deeply moving climax.
               </p>
               <p>
-                Blessed is a heartfelt comedy that celebrates the spirit of New Orleans—its resilience,
-                generosity, and joy—and reminds us that the richest journeys aren&apos;t measured in miles,
-                but in the connections we make along the way.
+                Filmed in the backyards and streets of New Orleans, with a cast of nonprofessional actors
+                playing versions of themselves, BLESSED captures the city’s irreverent humor, exuberant
+                music, and unmistakable joie de vivre.
+              </p>
+              <p>
+                Beneath its boisterous comedy lies a gently subversive examination of race, friendship, and
+                the assumptions we make about one another.
+              </p>
+              <p>
+                Provocative, sweet, and ultimately uplifting, BLESSED will make you laugh, make you weep, and
+                make you think.
               </p>
             </div>
           </div>
