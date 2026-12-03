@@ -48,4 +48,4 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 ## Last session
 
-- 2026-12-03: replaced About synopsis and hero tagline; kept “New Orleans” on one line in About
+- 2026-12-03: Instagram footer link points at @blessedmovieofficial

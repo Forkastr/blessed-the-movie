@@ -689,7 +689,12 @@ function Footer() {
             </p>
           </div>
           <div className="flex gap-6">
-            <a href="#" className="text-background/60 hover:text-background transition-colors">
+            <a
+              href="https://www.instagram.com/blessedmovieofficial/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-background/60 hover:text-background transition-colors"
+            >
               Instagram
             </a>
             <a href="#" className="text-background/60 hover:text-background transition-colors">
