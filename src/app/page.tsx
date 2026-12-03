@@ -236,12 +236,12 @@ function SynopsisSection() {
             </Badge>
             <h2 className="font-display text-4xl sm:text-5xl font-bold mb-6">
               Only in America. <br />
-              <span className="text-primary">Especially in New Orleans.</span>
+              <span className="text-primary">Especially in <span className="whitespace-nowrap">New Orleans.</span></span>
             </h2>
             <div className="space-y-4 text-lg text-foreground/70 leading-relaxed">
               <p>
-                When two unlikely friends in their sixties join forces at a backyard bike rental in New
-                Orleans, an astonishing assortment of people pass through their gates. Each brings a story of
+                When two unlikely friends in their sixties join forces at a backyard bike rental in{" "}
+                <span className="whitespace-nowrap">New Orleans</span>, an astonishing assortment of people pass through their gates. Each brings a story of
                 their own. Most are laugh-out-loud funny; others are unexpectedly tender.
               </p>
               <p>
@@ -250,7 +250,7 @@ function SynopsisSection() {
                 vignettes that gradually build toward an unexpected and deeply moving climax.
               </p>
               <p>
-                Filmed in the backyards and streets of New Orleans, with a cast of nonprofessional actors
+                Filmed in the backyards and streets of <span className="whitespace-nowrap">New Orleans</span>, with a cast of nonprofessional actors
                 playing versions of themselves, BLESSED captures the city’s irreverent humor, exuberant
                 music, and unmistakable joie de vivre.
               </p>
