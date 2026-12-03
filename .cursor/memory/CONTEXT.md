@@ -48,4 +48,4 @@ Official film website + EPK for *Blessed* — New Orleans comedy about J-Bird's 
 
 ## Last session
 
-- 2026-12-03: Instagram footer link points at @blessedmovieofficial
+- 2026-12-03: About section uses italic Blessed; Instagram footer links to @blessedmovieofficial

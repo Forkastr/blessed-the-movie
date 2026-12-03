@@ -246,12 +246,12 @@ function SynopsisSection() {
               </p>
               <p>
                 Inspired by actual events at writer and director Jane Howard’s own neighborhood bike
-                rental, BLESSED departs from traditional storytelling, weaving together a series of endearing
+                rental, <em className="italic">Blessed</em> departs from traditional storytelling, weaving together a series of endearing
                 vignettes that gradually build toward an unexpected and deeply moving climax.
               </p>
               <p>
                 Filmed in the backyards and streets of <span className="whitespace-nowrap">New Orleans</span>, with a cast of nonprofessional actors
-                playing versions of themselves, BLESSED captures the city’s irreverent humor, exuberant
+                playing versions of themselves, <em className="italic">Blessed</em> captures the city’s irreverent humor, exuberant
                 music, and unmistakable joie de vivre.
               </p>
               <p>
@@ -259,7 +259,7 @@ function SynopsisSection() {
                 the assumptions we make about one another.
               </p>
               <p>
-                Provocative, sweet, and ultimately uplifting, BLESSED will make you laugh, make you weep, and
+                Provocative, sweet, and ultimately uplifting, <em className="italic">Blessed</em> will make you laugh, make you weep, and
                 make you think.
               </p>
             </div>
